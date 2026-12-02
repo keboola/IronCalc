@@ -21,6 +21,34 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
 
+  npm/android-arm-eabi: {}
+
+  npm/android-arm64: {}
+
+  npm/darwin-arm64: {}
+
+  npm/darwin-universal: {}
+
+  npm/darwin-x64: {}
+
+  npm/linux-arm-gnueabihf: {}
+
+  npm/linux-arm-musleabihf: {}
+
+  npm/linux-arm64-gnu: {}
+
+  npm/linux-arm64-musl: {}
+
+  npm/linux-riscv64-gnu: {}
+
+  npm/linux-x64-gnu: {}
+
+  npm/linux-x64-musl: {}
+
+  npm/win32-arm64-msvc: {}
+
+  npm/win32-x64-msvc: {}
+
 packages:
 
   '@emnapi/core@1.8.1':
@@ -1239,8 +1267,8 @@ packages:
     resolution: {integrity: sha512-u1ZpIBCawJnO+0QePsEiOknOfCRq0yERxiAchT0i4li0WHNUJbf0evXXSXOcCAR4M8iMDoajXYmstm/qO81Isw==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  tar@7.5.7:
-    resolution: {integrity: sha512-fov56fJiRuThVFXD6o6/Q354S7pnWMJIVlDBYijsTNx6jKSE4pvrDTs6lUnmGvNyfJwFQQwWy3owKz1ucIhveQ==}
+  tar@7.5.24:
+    resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
   temp-dir@3.0.0:
@@ -1480,7 +1508,7 @@ snapshots:
       node-fetch: 2.7.0
       nopt: 8.1.0
       semver: 7.7.4
-      tar: 7.5.7
+      tar: 7.5.24
     transitivePeerDependencies:
       - encoding
       - supports-color
@@ -2395,7 +2423,7 @@ snapshots:
       serialize-error: 7.0.1
       strip-ansi: 7.1.2
 
-  tar@7.5.7:
+  tar@7.5.24:
     dependencies:
       '@isaacs/fs-minipass': 4.0.1
       chownr: 3.0.0
