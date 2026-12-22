@@ -21,6 +21,34 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
 
+  npm/android-arm-eabi: {}
+
+  npm/android-arm64: {}
+
+  npm/darwin-arm64: {}
+
+  npm/darwin-universal: {}
+
+  npm/darwin-x64: {}
+
+  npm/linux-arm-gnueabihf: {}
+
+  npm/linux-arm-musleabihf: {}
+
+  npm/linux-arm64-gnu: {}
+
+  npm/linux-arm64-musl: {}
+
+  npm/linux-riscv64-gnu: {}
+
+  npm/linux-x64-gnu: {}
+
+  npm/linux-x64-musl: {}
+
+  npm/win32-arm64-msvc: {}
+
+  npm/win32-x64-msvc: {}
+
 packages:
 
   '@emnapi/core@1.8.1':
@@ -852,8 +880,8 @@ packages:
     resolution: {integrity: sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==}
     engines: {node: '>=0.12'}
 
-  es-toolkit@1.44.0:
-    resolution: {integrity: sha512-6penXeZalaV88MM3cGkFZZfOoLGWshWWfdy0tWw/RlVVyhvMaWSBTOvXNeiW3e5FwdS5ePW0LGEu17zT139ktg==}
+  es-toolkit@1.54.0:
+    resolution: {integrity: sha512-FJGi3boRWj37yPXkjLxSJnz0NZoDrBZbmWFz1EBu4bi57oeiOubUrucPwm4TEF4z5G4RIfD28utqMrXa/evTNQ==}
 
   escalade@3.2.0:
     resolution: {integrity: sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==}
@@ -1494,7 +1522,7 @@ snapshots:
       clipanion: 4.0.0-rc.4(typanion@3.14.0)
       colorette: 2.0.20
       emnapi: 1.8.1
-      es-toolkit: 1.44.0
+      es-toolkit: 1.54.0
       js-yaml: 4.1.1
       obug: 2.1.1
       semver: 7.7.4
@@ -2074,7 +2102,7 @@ snapshots:
 
   entities@4.5.0: {}
 
-  es-toolkit@1.44.0: {}
+  es-toolkit@1.54.0: {}
 
   escalade@3.2.0: {}
 
